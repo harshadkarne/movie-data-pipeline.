@@ -1,0 +1,197 @@
+title,year,genre,imdb_rating,imdb_votes,runtime,release_date,budget,box_office,language,roi,success_label
+gully boy,2019,Drama|Music,8.2,22440,153,14 February 2019 (USA),5782853.0,28299498.0,hi,4.8936914011129105,Hit
+kabir singh,2019,Drama|Romance,7.2,20535,173,20 June 2019 (USA),8751000.0,55478164.0,hi,6.339637070049137,Hit
+mission mangal,2019,Drama|History,6.5,7165,130,15 August 2019 (USA),4571000.0,41512000.0,hi,9.081601400131262,Hit
+housefull 4,2019,Action|Comedy|Fantasy,3.3,4572,145,25 October 2019 (USA),18000000.0,35000000.0,hi,1.9444444444444444,Average
+mardaani 2,2019,Action|Drama|Thriller,7.4,8100,103,,2800000.0,8700000.0,hi,3.107142857142857,Hit
+aiyaary,2018,Action|Thriller,5.2,3538,157,16 February 2018 (USA),9150000.0,41000000.0,hi,4.48087431693989,Hit
+padmaavat,2018,Drama|History|Romance,7.0,24550,164,25 January 2018 (India),31000000.0,81673897.0,hi,2.6346418387096775,Hit
+hate story 4,2018,Crime|Drama|Thriller,3.3,1203,131,9 March 2018 (India),2900000.0,3200000.0,hi,1.103448275862069,Average
+hichki,2018,Comedy|Drama,7.5,8129,116,23 March 2018 (USA),2000000.0,25629954.0,hi,12.814977,Hit
+raazi,2018,Action|Drama|Thriller,7.8,20289,138,11 May 2018 (USA),4500000.0,23800000.0,hi,5.288888888888889,Hit
+dhadak,2018,Comedy|Drama|Romance,4.5,8363,138,20 July 2018 (USA),4800000.0,13000000.0,hi,2.7083333333333335,Hit
+sanju,2018,Biography|Drama,7.8,42718,155,29 June 2018 (USA),21918618.0,67414985.0,hi,3.075695055226566,Hit
+karwaan,2018,Comedy|Drama,7.5,9436,114,3 August 2018 (USA),3038109.0,3489863.0,hi,1.148695784120978,Average
+batti gul meter chalu,2018,Drama,6.1,4169,161,21 September 2018 (USA),7100000.0,9600000.0,hi,1.352112676056338,Average
+andhadhun,2018,Crime|Thriller,8.4,51615,139,5 October 2018 (USA),4500000.0,40000000.0,hi,8.88888888888889,Hit
+badhaai ho,2018,Comedy|Drama,8.0,21851,124,19 October 2018 (USA),4000000.0,39000000.0,hi,9.75,Hit
+tiger zinda hai,2017,Action|Adventure|Thriller,6.0,19760,161,22 December 2017 (USA),19000000.0,86610000.0,hi,4.558421052631579,Hit
+golmaal again,2017,Action|Comedy|Fantasy,4.9,7330,140,20 October 2017 (USA),8400000.0,37000000.0,hi,4.404761904761905,Hit
+judwaa 2,2017,Action|Comedy,3.8,7418,145,29 September 2017 (USA),10000000.0,34500000.0,hi,3.45,Hit
+thugs of hindostan,2018,Action|Adventure,4.0,15980,164,8 November 2018 (USA),31000000.0,3136000.0,hi,0.10116129032258064,Flop
+meri pyaari bindu,2017,Comedy|Drama|Romance,5.8,3266,117,12 May 2017 (USA),3014770.0,2437852.0,hi,0.8086361480311931,Flop
+hindi medium,2017,Comedy|Drama,7.8,18315,132,19 May 2017 (USA),3213790.0,52390000.0,hi,16.301625183972817,Hit
+jagga jasoos,2017,Action|Adventure|Comedy,6.4,8162,161,14 July 2017 (USA),19700000.0,12500000.0,hi,0.6345177664974619,Flop
+jab harry met sejal,2017,Comedy|Drama|Romance,5.3,17317,143,4 August 2017 (USA),16600000.0,15360368.0,hi,0.9253233734939759,Flop
+toilet: ek prem katha,2017,Comedy|Drama,7.2,15738,155,11 August 2017 (India),3700000.0,13800000.0,hi,3.72972972972973,Hit
+bareilly ki barfi,2017,Comedy|Romance,7.5,14907,116,18 August 2017 (USA),2740700.0,8050806.0,hi,2.937499908782428,Hit
+babumoshai bandookbaaz,2017,Action|Crime|Thriller,6.9,1508,122,25 August 2017 (USA),1400000.0,2500000.0,hi,1.7857142857142858,Average
+shubh mangal saavdhan,2017,Comedy|Romance,6.9,6815,119,1 September 2017 (USA),3425875.0,8838757.0,hi,2.5799998540518847,Hit
+haseena parkar,2017,Biography|Crime|Thriller,4.2,976,135,21 September 2017 (Kuwait),2400000.0,1240000.0,hi,0.5166666666666667,Flop
+poster boys,2017,Comedy,5.5,1272,128,8 September 2017 (USA),2360586.0,3540879.0,hi,1.5,Average
+secret superstar,2017,Drama|Music,7.9,17698,150,18 October 2017 (USA),286284.0,137416709.0,hi,480.0013587905716,Hit
+fukrey returns,2017,Comedy,6.5,4105,141,8 December 2017 (USA),2800000.0,14000000.0,hi,5.0,Hit
+ghayal: once again,2016,Action|Drama,6.4,4707,127,5 February 2016 (India),6629605.0,7637304.0,hi,1.1519998551949928,Average
+sanam re,2016,Drama|Romance,3.1,2622,120,12 February 2016 (India),3056472.0,4472886.0,hi,1.463414682025551,Average
+neerja,2016,Biography|Drama|Thriller,7.7,19046,122,19 February 2016 (USA),2900000.0,17618280.0,hi,6.075268965517242,Hit
+kapoor & sons,2016,Comedy|Drama|Romance,7.7,20586,132,18 March 2016 (USA),3577143.0,17412627.0,hi,4.8677469701379,Hit
+te3n,2016,Drama|Mystery|Thriller,7.2,10451,136,10 June 2016 (USA),5069632.0,4817642.0,hi,0.9502942225392297,Flop
+udta punjab,2016,Action|Crime|Drama,7.8,23995,148,17 June 2016 (USA),5980000.0,14900000.0,hi,2.491638795986622,Hit
+raman raghav 2.0,2016,Crime|Drama|Thriller,7.3,11202,133,24 June 2016 (USA),521873.0,1013926.0,hi,1.942859661258582,Average
+baar baar dekho,2016,Comedy|Drama|Romance,5.3,5608,141,9 September 2016 (USA),7400000.0,9100000.0,hi,1.2297297297297298,Average
+force 2,2016,Action|Thriller,6.2,4340,127,18 November 2016 (USA),6500000.0,6900000.0,hi,1.0615384615384615,Average
+dear zindagi,2016,Drama|Romance,7.6,32790,151,23 November 2016 (USA),4300000.0,3376375.0,hi,0.785203488372093,Flop
+befikre,2016,Comedy|Drama|Romance,3.9,6490,130,9 December 2016 (USA),15500000.0,9600000.0,hi,0.6193548387096774,Flop
+prem ratan dhan payo,2015,Action|Drama|Musical,4.6,16087,164,12 November 2015 (USA),23400000.0,67000000.0,hi,2.8632478632478633,Hit
+tanu weds manu: returns,2015,Comedy|Drama|Romance,7.7,24338,128,22 May 2015 (USA),6153000.0,39270000.0,hi,6.382252559726963,Hit
+tanu weds manu: returns,2015,Comedy|Drama|Romance,7.7,24338,128,22 May 2015 (USA),6153000.0,39270000.0,hi,6.382252559726963,Hit
+bajrangi bhaijaan,2015,Action|Comedy|Drama,8.0,65877,163,17 July 2015 (USA),13000000.0,150000000.0,hi,11.538461538461538,Hit
+bajirao mastani,2015,Action|Drama|History,7.2,29141,158,18 December 2015 (USA),19500000.0,56000000.0,hi,2.871794871794872,Hit
+gabbar is back,2015,Action,7.1,21430,128,1 May 2015 (India),11000000.0,41000000.0,hi,3.727272727272727,Hit
+gabbar is back,2015,Action,7.1,21430,128,1 May 2015 (India),11000000.0,41000000.0,hi,3.727272727272727,Hit
+tevar,2015,Action|Drama|Romance,4.1,2756,157,9 January 2015 (USA),5600000.0,7800000.0,hi,1.3928571428571428,Average
+detective byomkesh bakshy!,2015,Action|Mystery|Thriller,7.6,14674,139,3 April 2015 (USA),5100000.0,5200000.0,hi,1.0196078431372548,Average
+piku,2015,Comedy|Drama,7.6,25692,123,8 May 2015 (USA),5500000.0,22159216.0,hi,4.028948363636363,Hit
+bombay velvet,2015,Action|Crime|Drama,5.7,5116,149,15 May 2015 (USA),18000000.0,1500000.0,hi,0.08333333333333333,Flop
+dil dhadakne do,2015,Comedy|Drama|Romance,6.8,13084,170,5 June 2015 (USA),13000000.0,22000000.0,hi,1.6923076923076923,Average
+bangistan,2015,Comedy|Drama,4.6,992,135,7 August 2015 (USA),3600000.0,830000.0,hi,0.23055555555555557,Flop
+ranbanka,2015,Action,3.7,118,98,6 November 2015 (India),1183424.0,36982.0,hi,0.03125,Flop
+karar: the deal,2014,Thriller,4.3,53,115,21 February 2014 (India),130138.0,202593.0,hi,1.5567551368547234,Average
+ankhon dekhi,2013,Comedy|Drama,8.0,8672,107,21 March 2014 (India),800000.0,187000.0,hi,0.23375,Flop
+the xposé,2014,Thriller,3.2,1419,113,16 May 2014 (India),2459000.0,3278000.0,hi,1.3330622204148028,Average
+hawaa hawaai,2014,Drama|Family|Sport,7.4,1560,120,9 May 2014 (India),1460000.0,1505000.0,hi,1.0308219178082192,Average
+heropanti,2014,Action|Romance,5.3,7438,146,23 May 2014 (India),4200000.0,10000000.0,hi,2.380952380952381,Hit
+hate story 2,2014,Drama|Thriller,4.4,1903,130,18 July 2014 (India),2300000.0,4600000.0,hi,2.0,Hit
+singham returns,2014,Action|Drama,5.7,6745,142,15 August 2014 (USA),13000000.0,26000000.0,hi,2.0,Hit
+mardaani,2014,Action|Crime|Drama,7.3,9623,113,22 August 2014 (India),2100000.0,7600000.0,hi,3.619047619047619,Hit
+raja natwarlal,2014,Crime|Thriller,6.1,3666,141,29 August 2014 (India),5.0,4.0,hi,0.8,Flop
+creature 3d,2014,Action|Horror|Sci-Fi,3.1,1160,134,12 September 2014 (India),33000000.0,42000000.0,hi,1.2727272727272727,Average
+kill dil,2014,Action|Drama|Romance,4.3,3641,127,14 November 2014 (USA),6431385.0,8376879.0,hi,1.3025000058307814,Average
+matru ki bijlee ka mandola,2013,Comedy|Drama,5.6,5794,151,11 January 2013 (India),6500000.0,8100000.0,hi,1.2461538461538462,Average
+special 26,2013,Crime|Drama|Thriller,8.0,46590,144,8 February 2013 (India),7100000.0,18000000.0,hi,2.535211267605634,Hit
+aashiqui 2,2013,Drama|Music|Musical,7.0,24878,132,26 April 2013 (India),1300000.0,16000000.0,hi,12.307692307692308,Hit
+ek thi daayan,2013,Horror|Romance|Thriller,5.7,3628,135,18 April 2013 (India),3500000.0,6500000.0,hi,1.8571428571428572,Average
+go goa gone,2013,Action|Adventure|Comedy,6.6,10605,108,10 May 2013 (India),2700000.0,5400000.0,hi,2.0,Hit
+ishkq in paris,2013,Comedy|Romance,3.8,692,95,24 May 2013 (India),2000000.0,355000.0,hi,0.1775,Flop
+yeh jawaani hai deewani,2013,Comedy|Drama|Musical,7.1,34952,160,31 May 2013 (India),7700000.0,46000000.0,hi,5.974025974025974,Hit
+fukrey,2013,Comedy|Drama|Romance,6.9,9666,139,14 June 2013 (USA),2200000.0,5200000.0,hi,2.3636363636363638,Hit
+raanjhanaa,2013,Drama|Romance,7.6,27434,140,21 June 2013 (India),6400000.0,1171761.0,hi,0.18308765625,Flop
+bhaag milkha bhaag,2013,Biography|Drama|Sport,8.2,56205,186,12 July 2013 (USA),4600000.0,25000000.0,hi,5.434782608695652,Hit
+madras cafe,2013,Action|Drama|Thriller,7.7,21393,130,23 August 2013 (India),5400000.0,6500000.0,hi,1.2037037037037037,Average
+ramaiya vastavaiya,2013,Action|Drama|Romance,5.6,3118,148,19 July 2013 (India),4600000.0,7300000.0,hi,1.5869565217391304,Average
+chennai express,2013,Action|Comedy,6.0,45649,141,8 August 2013 (USA),18000000.0,62000000.0,hi,3.4444444444444446,Hit
+grand masti,2013,Comedy|Drama|Romance,4.3,5423,137,13 September 2013 (USA),4900000.0,19000000.0,hi,3.877551020408163,Hit
+the lunchbox,2013,Drama|Romance,7.8,43790,104,20 September 2013 (India),3400000.0,17240000.0,hi,5.070588235294117,Hit
+bullett raja,2013,Action|Crime|Drama,5.0,3508,138,29 November 2013 (USA),7.0,12.0,hi,1.7142857142857142,Average
+dhoom 3,2013,Action|Thriller,5.4,41052,172,20 December 2013 (India),19500000.0,91000000.0,hi,4.666666666666667,Hit
+lootera,2013,Drama|Romance,7.3,13794,136,5 July 2013 (India),4100000.0,5100000.0,hi,1.2439024390243902,Average
+hate story,2012,Drama|Thriller,5.3,3234,140,20 April 2012 (India),1300000.0,2300000.0,hi,1.7692307692307692,Average
+tezz,2012,Action|Crime|Drama,3.9,2001,121,26 April 2012 (India),7500000.0,3800000.0,hi,0.5066666666666667,Flop
+fatso!,2012,Comedy|Fantasy|Romance,5.7,360,98,4 May 2012 (India),1685336.0,41197.0,hi,0.024444383790531977,Flop
+gangs of wasseypur,2012,Action|Comedy|Crime,8.2,71636,321,2 August 2012 (Singapore),1400000.0,4100000.0,hi,2.9285714285714284,Hit
+gangs of wasseypur – part 2,2012,Action|Comedy|Crime,8.2,71636,321,2 August 2012 (Singapore),1670000.0,4900000.0,hi,2.934131736526946,Hit
+ek tha tiger,2012,Action|Romance|Thriller,5.5,26996,132,15 August 2012 (India),14040000.0,62690000.0,hi,4.465099715099715,Hit
+barfi!,2012,Comedy|Drama|Romance,8.1,70443,151,14 September 2012 (India),4437508.0,2804874.0,hi,0.6320831421599691,Flop
+omg – oh my god!,2012,Comedy|Drama|Fantasy,8.2,46072,125,28 September 2012 (India),2500000.0,19000000.0,hi,7.6,Hit
+aiyyaa,2012,Comedy|Romance,4.3,1571,152,12 October 2012 (India),1200000.0,2500000.0,hi,2.0833333333333335,Hit
+bhoot returns,2012,Horror|Mystery|Thriller,2.5,480,85,12 October 2012 (India),750000.0,890000.0,hi,1.1866666666666668,Average
+student of the year,2012,Comedy|Drama|Romance,5.4,13358,146,19 October 2012 (USA),8391922.0,13749809.0,hi,1.6384576739392955,Average
+jab tak hai jaan,2012,Drama|Romance,6.7,48945,176,13 November 2012 (India),6087315.0,27942181.0,hi,4.590230832477045,Hit
+son of sardaar,2012,Action|Comedy,4.0,8258,141,13 November 2012 (India),4300000.0,2200000.0,hi,0.5116279069767442,Flop
+housefull 2,2012,Action|Comedy|Musical,5.2,12146,145,5 April 2012 (India),7100000.0,22000000.0,hi,3.0985915492957745,Hit
+bol bachchan,2012,Action|Comedy,5.5,7533,155,6 July 2012 (India),6300000.0,21000000.0,hi,3.3333333333333335,Hit
+english vinglish,2012,Comedy|Drama|Family,7.8,31107,134,5 October 2012 (India),2840000.0,11620000.0,hi,4.091549295774648,Hit
+dil toh baccha hai ji,2011,Comedy|Drama|Romance,5.7,3387,143,28 January 2011 (India),2600000.0,5700000.0,hi,2.1923076923076925,Hit
+7 khoon maaf,2011,Drama|Mystery|Thriller,6.1,5059,137,18 February 2011 (USA),2200000.0,2900000.0,hi,1.3181818181818181,Average
+tanu weds manu,2011,Comedy|Drama|Romance,6.7,12091,113,25 February 2011 (India),400000.0,252000.0,hi,0.63,Flop
+pyaar ka punchnama,2011,Comedy|Drama|Romance,7.7,18369,149,20 May 2011 (India),1400000.0,7200000.0,hi,5.142857142857143,Hit
+zindagi na milegi dobara,2011,Comedy|Drama,8.1,60826,155,15 July 2011 (India),7700000.0,160000000.0,hi,20.77922077922078,Hit
+singham,2011,Action|Drama,6.7,13176,143,22 July 2011 (India),4800000.0,30000000.0,hi,6.25,Hit
+aarakshan,2011,Drama,6.2,4629,164,12 August 2011 (USA),6100000.0,7900000.0,hi,1.2950819672131149,Average
+mere brother ki dulhan,2011,Comedy|Family|Romance,5.8,8390,139,9 September 2011 (USA),5510000.0,18050000.0,hi,3.2758620689655173,Hit
+ra.one,2011,Action|Adventure|Sci-Fi,4.6,36221,156,26 October 2011 (India),24000000.0,35911689.0,hi,1.496320375,Average
+the dirty picture,2011,Biography|Drama,6.6,8067,144,2 December 2011 (India),2600000.0,17000000.0,hi,6.538461538461538,Hit
+my name is khan,2010,Drama,8.0,92755,165,12 February 2010 (USA),12000000.0,42345360.0,hi,3.52878,Hit
+karthik calling karthik,2010,Drama|Mystery|Thriller,7.0,9451,135,26 February 2010 (India),2800000.0,3900000.0,hi,1.3928571428571428,Average
+don 2,2011,Action|Crime|Thriller,7.1,47109,148,23 December 2011 (India),11000000.0,2900000.0,hi,0.2636363636363636,Flop
+hum tum aur ghost,2010,Comedy|Drama|Fantasy,4.7,613,125,26 March 2010 (India),1900000.0,680000.0,hi,0.35789473684210527,Flop
+once upon a time in mumbaai,2010,Action|Crime|Drama,7.4,15169,134,30 July 2010 (India),19000000.0,8300000.0,hi,0.4368421052631579,Flop
+peepli live,2010,Comedy|Drama,7.4,11141,95,13 August 2010 (USA),2270000.0,6900000.0,hi,3.039647577092511,Hit
+lafangey parindey,2010,Action|Drama|Romance,5.2,1871,126,20 August 2010 (India),4500000.0,5000000.0,hi,1.1111111111111112,Average
+break ke baad,2010,Comedy|Drama|Romance,5.2,3714,118,26 November 2010 (USA),2600000.0,427628.0,hi,0.1644723076923077,Flop
+phas gaye re obama,2010,Comedy|Crime|Drama,7.5,4660,108,3 December 2010 (India),1312000.0,3061870.0,hi,2.3337423780487807,Hit
+band baaja baaraat,2010,Comedy|Drama|Romance,7.2,14081,139,10 December 2010 (India),3300000.0,7400000.0,hi,2.242424242424242,Hit
+i hate luv storys,2010,Comedy|Drama|Romance,5.6,7059,129,2 July 2010 (India),4400000.0,12000000.0,hi,2.727272727272727,Hit
+dulha mil gaya,2010,Comedy|Drama|Romance,4.2,2314,152,8 January 2010 (India),5600000.0,2700000.0,hi,0.48214285714285715,Flop
+anjaana anjaani,2010,Comedy|Drama|Musical,5.8,5697,151,1 October 2010 (India),6400000.0,5900000.0,hi,0.921875,Flop
+action replayy,2010,Comedy|Romance|Sci-Fi,4.2,5094,129,5 November 2010 (India),10000000.0,5000000.0,hi,0.5,Flop
+3 idiots,2009,Comedy|Drama,8.4,310481,170,25 December 2009 (India),9000000.0,70000000.0,hi,7.777777777777778,Hit
+luck by chance,2009,Drama,7.0,8979,156,30 January 2009 (India),2300000.0,3000000.0,hi,1.3043478260869565,Average
+love aaj kal,2009,Comedy|Drama|Romance,6.8,13609,128,31 July 2009 (India),12500000.0,20794985.0,hi,1.6635988,Average
+raaz: the mystery continues,2009,Horror|Mystery|Romance,5.6,2976,151,23 January 2009 (India),6250000.0,8000000.0,hi,1.28,Average
+billu,2009,Comedy|Drama,6.1,9507,137,13 February 2009 (India),5750000.0,10000000.0,hi,1.7391304347826086,Average
+kaminey,2009,Action|Crime|Drama,7.4,15696,130,14 August 2009 (India),9000000.0,18130000.0,hi,2.0144444444444445,Hit
+wake up sid,2009,Comedy|Drama|Romance,7.6,25630,138,2 October 2009 (India),3000000.0,11000000.0,hi,3.6666666666666665,Hit
+main aurr mrs khanna,2009,Comedy|Drama|Romance,3.6,2494,109,16 October 2009 (India),2200000.0,3600000.0,hi,1.6363636363636365,Average
+de dana dan,2009,Comedy|Crime,5.3,6357,162,27 November 2009 (USA),8000000.0,9000000.0,hi,1.125,Average
+chandni chowk to china,2009,Action|Comedy,4.0,7266,154,16 January 2009 (USA),12000000.0,17000000.0,hi,1.4166666666666667,Average
+singh is kinng,2008,Action|Comedy|Crime,5.7,13333,135,8 August 2008 (USA),14000000.0,25000000.0,hi,1.7857142857142858,Average
+golmaal returns,2008,Comedy|Crime,5.1,6427,135,29 October 2008 (India),4200000.0,9600000.0,hi,2.2857142857142856,Hit
+jodhaa akbar,2008,Action|Drama|History,7.6,27541,213,15 February 2008 (USA),5800000.0,28700000.0,hi,4.948275862068965,Hit
+bachna ae haseeno,2008,Comedy|Drama|Romance,6.2,9439,152,15 August 2008 (India),2400000.0,9600000.0,hi,4.0,Hit
+sarkar raj,2008,Crime|Drama,6.8,6798,125,6 June 2008 (India),820000.0,8130000.0,hi,9.914634146341463,Hit
+kismat konnection,2008,Comedy|Drama|Romance,5.2,4894,153,18 July 2008 (USA),4180000.0,11000000.0,hi,2.6315789473684212,Hit
+roadside romeo,2008,Adventure|Animation|Comedy,5.2,1184,93,24 October 2008 (India),7000000.0,1100000.0,hi,0.15714285714285714,Flop
+oye lucky! lucky oye!,2008,Comedy|Crime|Drama,7.7,15014,125,28 November 2008 (India),1400000.0,1700000.0,hi,1.2142857142857142,Average
+bhool bhulaiyaa,2007,Comedy|Horror|Mystery,7.2,19469,159,12 October 2007 (India),3800000.0,9900000.0,hi,2.6052631578947367,Hit
+chak de! india,2007,Drama|Family|Sport,8.2,68421,153,10 August 2007 (India),6300000.0,40000000.0,hi,6.349206349206349,Hit
+heyy babyy,2007,Comedy|Drama,6.0,12013,144,24 August 2007 (USA),9400000.0,2200000.0,hi,0.23404255319148937,Flop
+honeymoon travels pvt. ltd.,2007,Comedy|Drama|Romance,6.1,2087,118,23 February 2007 (India),1400000.0,2500000.0,hi,1.7857142857142858,Average
+jab we met,2007,Comedy|Drama|Romance,7.9,43507,138,26 October 2007 (USA),2300000.0,10065630.0,hi,4.376360869565217,Hit
+good boy bad boy,2007,Comedy|Musical|Romance,3.7,1541,115,11 May 2007 (India),3900000.0,4400000.0,hi,1.1282051282051282,Average
+life in a... metro,2007,Comedy|Drama|Romance,7.4,10056,132,11 May 2007 (India),1100000.0,2900000.0,hi,2.6363636363636362,Hit
+manorama six feet under,2007,Crime|Drama|Mystery,7.7,6013,137,21 September 2007 (India),4000000.0,4500000.0,hi,1.125,Average
+om shanti om,2007,Action|Comedy|Drama,6.7,35974,162,9 November 2007 (India),9100000.0,37707444.0,hi,4.143675164835165,Hit
+saawariya,2007,Drama|Musical|Romance,5.3,6957,142,9 November 2007 (India),12500000.0,34750000.0,hi,2.78,Hit
+shootout at lokhandwala,2007,Action|Crime,7.1,8778,122,25 May 2007 (India),11000000.0,12000000.0,hi,1.0909090909090908,Average
+taare zameen par,2007,Drama|Family,8.4,148498,165,21 December 2007 (India),2600000.0,28430000.0,hi,10.934615384615384,Hit
+ta ra rum pum,2007,Family|Romance|Sport,5.6,3845,153,27 April 2007 (India),6000000.0,15242548.0,hi,2.5404246666666666,Hit
+bhagam bhag,2006,Comedy|Mystery|Thriller,6.3,9329,157,22 December 2006 (India),7111000.0,15071000.0,hi,2.119392490507664,Hit
+dhoom 2,2006,Action|Crime|Thriller,6.5,21960,152,24 November 2006 (India),11000000.0,46396427.0,hi,4.217857,Hit
+golmaal: fun unlimited,2006,Action|Comedy|Drama,7.4,13600,150,14 July 2006 (India),1800000.0,4900000.0,hi,2.7222222222222223,Hit
+kabhi alvida naa kehna,2006,Drama|Romance,6.1,17001,193,11 August 2006 (India),7400000.0,17000000.0,hi,2.2972972972972974,Hit
+lage raho munna bhai,2006,Comedy|Drama|Romance,8.1,39486,144,1 September 2006 (USA),1800000.0,31517561.0,hi,17.509756111111113,Hit
+krrish,2006,Action|Sci-Fi,6.3,16590,185,23 June 2006 (India),5000000.0,16000000.0,hi,3.2,Hit
+malamaal weekly,2006,Comedy|Drama|Romance,6.9,4892,137,10 March 2006 (India),839886.0,5123310.0,hi,6.100006429443996,Hit
+phir hera pheri,2006,Comedy|Crime,6.7,13821,153,9 June 2006 (USA),4000000.0,15360000.0,hi,3.84,Hit
+rang de basanti,2006,Comedy|Drama,8.2,103071,167,26 January 2006 (USA),2200000.0,11502151.0,hi,5.228250454545455,Hit
+bluffmaster!,2005,Comedy|Crime|Drama,6.6,5321,137,16 December 2005 (USA),1823152.0,7133082.0,hi,3.9124998902998764,Hit
+mangal pandey: the rising,2005,Biography|Drama|History,6.6,8873,150,12 August 2005 (India),70000000.0,7250000.0,hi,0.10357142857142858,Flop
+no entry,2005,Comedy|Drama|Musical,6.6,9807,158,26 August 2005 (India),3500000.0,14000000.0,hi,4.0,Hit
+paheli,2005,Drama|Fantasy|Romance,6.5,11820,140,24 June 2005 (India),4900000.0,11000000.0,hi,2.2448979591836733,Hit
+socha na tha,2005,Comedy|Romance,7.5,6878,137,4 March 2005 (India),1500000.0,2400000.0,hi,1.6,Average
+vaah! life ho toh aisi!,2005,Comedy|Drama|Family,4.4,1896,153,23 December 2005 (India),2721088.0,4308390.0,hi,1.5833335783333726,Average
+veer-zaara,2004,Drama|Family|Musical,7.8,45896,192,12 November 2004 (India),7000000.0,29385320.0,hi,4.197902857142857,Hit
+dhoom,2004,Action|Crime|Thriller,6.7,16754,129,27 August 2004 (India),1500000.0,12000000.0,hi,8.0,Hit
+khakee,2004,Action|Crime|Drama,7.4,14234,174,23 January 2004 (USA),3344039.0,6546059.0,hi,1.9575306986551293,Average
+yuva,2004,Action|Drama|Thriller,7.4,8045,161,22 May 2004 (India),4600000.0,6700000.0,hi,1.4565217391304348,Average
+aitraaz,2004,Drama|Romance|Thriller,6.6,9027,160,12 November 2004 (USA),3500000.0,9250000.0,hi,2.642857142857143,Hit
+garv: pride & honour,2004,Action|Crime|Drama,5.5,3122,162,9 July 2004 (India),1300000.0,2900000.0,hi,2.230769230769231,Hit
+i proud to be an indian,2004,Action|Crime|Drama,6.1,483,129,13 February 2004 (India),1185140.0,887613.0,hi,0.7489520225458596,Flop
+swades,2004,Drama,8.2,76737,210,17 December 2004 (India),2900000.0,4800000.0,hi,1.6551724137931034,Average
+yeh lamhe judaai ke,2004,Drama|Mystery|Romance,3.8,1519,135,9 April 2004 (India),4800000.0,11000000.0,hi,2.2916666666666665,Hit
+koi... mil gaya,2003,Action|Drama|Romance,7.1,19430,171,8 August 2003 (USA),3750000.0,10000000.0,hi,2.6666666666666665,Hit
+qayamat: city under threat,2003,Action|Drama|Romance,4.7,1978,156,11 July 2003 (India),1900000.0,3400000.0,hi,1.7894736842105263,Average
+baaz: a bird in danger,2003,Mystery|Thriller,3.1,304,180,7 February 2003 (India),986250.0,750000.0,hi,0.7604562737642585,Flop
+tujhe meri kasam,2003,Romance,6.5,323,155,3 January 2003 (India),420000.0,1850000.0,hi,4.404761904761905,Hit
+hum tumhare hain sanam,2002,Drama|Romance,5.4,6040,174,24 May 2002 (India),4800000.0,14000000.0,hi,2.9166666666666665,Hit
+aap mujhe achche lagne lage,2002,Action|Drama|Romance,3.1,2122,180,19 April 2002 (USA),1600000.0,13000000.0,hi,8.125,Hit
+deewangee,2002,Crime|Drama|Mystery,6.6,2281,169,25 October 2002 (India),220000000.0,992178.0,hi,0.0045099,Flop
+na tum jaano na hum,2002,Comedy|Drama|Musical,5.0,2553,158,10 May 2002 (India),5800000.0,8000000.0,hi,1.3793103448275863,Average
+the legend of bhagat singh,2002,Action|Biography|Drama,8.1,13455,155,7 June 2002 (India),3000000.0,6000000.0,hi,2.0,Hit
+kabhi khushi kabhie gham...,2001,Drama|Musical|Romance,7.4,41143,210,14 December 2001 (USA),7500000.0,11336308.0,hi,1.5115077333333333,Average
+lagaan,2001,Adventure|Drama|Musical,8.1,95686,224,15 June 2001 (USA),5200000.0,8100000.0,hi,1.5576923076923077,Average
+lagaan,2001,Adventure|Drama|Musical,8.1,95686,224,15 June 2001 (USA),5200000.0,8100000.0,hi,1.5576923076923077,Average
+dil chahta hai,2001,Comedy|Drama|Romance,8.1,62313,183,10 August 2001 (India),2079000.0,4099000.0,hi,1.9716209716209716,Average
+one 2 ka 4,2001,Action|Comedy|Crime,5.4,4484,169,30 March 2001 (India),5200000.0,5900000.0,hi,1.1346153846153846,Average
+love ke liye kuch bhi karega,2001,Comedy|Crime|Romance,6.0,1409,131,29 June 2001 (UK),2500000.0,4500000.0,hi,1.8,Average
